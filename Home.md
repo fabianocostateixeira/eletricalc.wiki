@@ -4,3 +4,5 @@ Welcome to the eletricalc wiki!
 | ------------- | ------------- |
 | Content Cell  | Content Cell  |
 | Content Cell  | Content Cell  |
+
+`printf`
