@@ -1,4 +1,4 @@
-Heroku oferece um serviço de plataforma como serviço (PaaS) para, entre outras coisas, hospedagem de aplicações web. O serviço suporta diferentes linguagens e é amplamente utilizado por desenvolvedor.
+Heroku oferece um serviço de plataforma como serviço (PaaS) para, entre outras coisas, hospedagem de aplicações web. O serviço suporta diferentes linguagens, sendo amplamente utilizado por desenvolvedores de softwares.
 Neste tutorial é apresentada uma forma simples de realizar a integração do Github ao Heroku de forma que um projeto existente em um repositório possa ser implantado de forma simples e eficiente.
 ## Passo 1
 Antes de iniciarmos o processo de integração vamos preparar nosso repositório para que uma aplicação estática (HTML, CSS e JS) possa ser hospedada no Heroku.
