@@ -12,7 +12,7 @@ Por padrão, o Heroku não suporta a implantação de projetos Web estáticos se
 ## Passo 2
 A primeira coisa a ser feita no Heroku é a criação de uma aplicação. Para isso, selecione “new” e “Create new app”
 
-https://github.com/fabianocostateixeira/eletricalc/blob/main/images/imagem1.png
+![Imagem demonstrando que o usuário deve clicar em "Create new app"](https://github.com/fabianocostateixeira/eletricalc/blob/main/images/imagem1.png  )
  
 Após isso, escolha o nome da aplicação e a região de hospedagem.
 
