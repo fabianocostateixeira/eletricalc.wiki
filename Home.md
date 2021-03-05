@@ -12,25 +12,38 @@ Por padrão, o Heroku não suporta a implantação de projetos Web estáticos se
 
 ## Passo 2
 A primeira coisa a ser feita no Heroku é a criação de uma aplicação. Para isso, selecione “new” e “Create new app”
+
+https://github.com/fabianocostateixeira/eletricalc/blob/main/images/imagem1.png
  
 Após isso, escolha o nome da aplicação e a região de hospedagem.
+
+https://github.com/fabianocostateixeira/eletricalc/blob/main/images/imagem2.png
  
 ## Passo 3
 Configure o acesso ao GitHub. Para isso, dentro da aba “deploy”, clique em “Github”. 
- 
+
+https://github.com/fabianocostateixeira/eletricalc/blob/main/images/imagem3.png
+
 Será apresentada a opção para realizar a conexão com o Github. Clique em “Connect to Github”
+
+https://github.com/fabianocostateixeira/eletricalc/blob/main/images/imagem4.png
  
 Nesse momento será aberta uma janela para a realização da autenticação e autorização de acesso. Assume-se que o usuário já está autenticado ao Github (o usuário já fez login  no www.github.com em outra aba). Sendo assim, basta clicar em “Authorize Heroku”.
- 
+
+https://github.com/fabianocostateixeira/eletricalc/blob/main/images/imagem5.png
 
 ## Passo 4
 Faça a busca do repositório ao qual deseja se conectar. Para isso, (1) informe o nome do repositório, (2) realize a busca e (3) solicite a conexão.
  
+https://github.com/fabianocostateixeira/eletricalc/blob/main/images/imagem6.png
 
 ## Passo 5
 Nesse momento o ambiente já está pronto para realizar o deploy da aplicação. Para isso, escolha a “branch” a ser implantada e clique em “Deploy Branch”
- 
+
+https://github.com/fabianocostateixeira/eletricalc/blob/main/images/imagem7.png 
+
 ## Passo 6
 Agora a aplicação já está hospedada e você pode acessá-la clicando em “view”
  
- 
+https://github.com/fabianocostateixeira/eletricalc/blob/main/images/imagem8.png
+https://github.com/fabianocostateixeira/eletricalc/blob/main/images/imagem9.png
