@@ -1,8 +1,8 @@
 Heroku oferece um serviço de plataforma como serviço (PaaS) para, entre outras coisas, hospedagem de aplicações web. O serviço suporta diferentes linguagens, sendo amplamente utilizado por desenvolvedores de softwares.
 Neste tutorial é apresentada uma forma simples de realizar a integração do Github ao Heroku de forma que um projeto existente em um repositório possa ser implantado de forma simples e eficiente.
 ## Passo 1
-Antes de iniciarmos o processo de integração vamos preparar nosso repositório para que uma aplicação estática (HTML, CSS e JS) possa ser hospedada no Heroku.
-Por padrão, o Heroku não suporta a implantação de projetos Web estáticos sem alguns procedimentos. Dessa forma, realizaremos um procedimento de forma que o projeto implantado seja classificado como uma aplicação PHP. Para isso, na pasta raiz (a mesma onde fica o index.html) faremos a inserção dos arquivos da tabela abaixo com seus respectivos conteúdos.
+Antes de iniciar o processo de integração é necessário preparar o repositório do Github para que uma aplicação estática (HTML, CSS e JS) possa ser hospedada no Heroku.
+Por padrão, o Heroku não suporta a implantação de projetos Web estáticos sem alguns ajustes. Dessa forma, realizaremos um procedimento de forma que o projeto implantado seja classificado como uma aplicação PHP. Para isso, na pasta raiz (a mesma onde fica o index.html) é preciso realizar a inserção dos arquivos da tabela abaixo com seus respectivos conteúdos.
 
 | Nome do arquivo | Conteúdo do arquivo |
 | ------------- | ------------- |
